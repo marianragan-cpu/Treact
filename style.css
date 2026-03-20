@@ -6,10 +6,12 @@
     padding: 0;
     box-sizing: border-box;
     font-family: inter, sans-serif;
+    color: #243e63;
 }
 
 html {
     scroll-behavior: smooth;
+    display: block;
 }
 
 body {
@@ -17,18 +19,56 @@ body {
     overflow-x: hidden;
 }
 
+.purple {
+    color: #6415ff;
+}
+
+/* 
+
+Navigation 
+
+*/
 .nav__container {
     width: 100%;
     max-width: 1200px;
-    padding: 0 18px;
+    padding: 32px, 0, 0;
+    padding-top: 32px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin: 0 auto;
 }
 
+.nav__row {
+    width: 100%;
+    display: flex;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 40px;
+}
+
+.nav__logo--title {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav__links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: #243e63;
+}
+
 ul {
     display: flex;
+    align-items: center;
     gap: 24px;
 }
 
@@ -36,7 +76,3 @@ li {
     list-style-type: none;
 }
 
-.nav__link {
-    list-style: none;
-    text-decoration: none;
-}
